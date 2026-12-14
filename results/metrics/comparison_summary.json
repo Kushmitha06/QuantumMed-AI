@@ -1,0 +1,77 @@
+{
+    "classical": {
+        "model": "Classical SVM",
+        "accuracy": 0.956140350877193,
+        "precision": 0.9743589743589743,
+        "recall": 0.9047619047619048,
+        "f1_score": 0.9382716049382716,
+        "roc_auc": 0.996031746031746,
+        "training_time": 0.005299083997670095,
+        "prediction_time": 0.0005217500001890585,
+        "training_samples": 455,
+        "testing_samples": 114,
+        "features": 4,
+        "confusion_matrix": [
+            [
+                71,
+                1
+            ],
+            [
+                4,
+                38
+            ]
+        ]
+    },
+    "quantum": {
+        "model": "Quantum SVM",
+        "accuracy": 0.8508771929824561,
+        "precision": 0.8205128205128205,
+        "recall": 0.7619047619047619,
+        "f1_score": 0.7901234567901234,
+        "roc_auc": 0.9156746031746033,
+        "training_time": 0.9183621249976568,
+        "prediction_time": 0.18931408300704788,
+        "kernel_training_time": 0.9103260830015643,
+        "svm_training_time": 0.008036041996092536,
+        "training_samples": 455,
+        "testing_samples": 114,
+        "features": 4,
+        "qubits": 4,
+        "circuit_depth": 19,
+        "total_gates": 34,
+        "gate_distribution": {
+            "p": 14,
+            "cx": 12,
+            "h": 8
+        },
+        "repetitions": 2,
+        "entanglement": "linear",
+        "simulator": "Exact statevector",
+        "confusion_matrix": [
+            [
+                65,
+                7
+            ],
+            [
+                10,
+                32
+            ]
+        ]
+    },
+    "best_accuracy_model": "Classical SVM",
+    "accuracy_difference_percentage_points": 10.526315789473683,
+    "prediction_comparison": {
+        "both_correct": 97,
+        "classical_only_correct": 12,
+        "quantum_only_correct": 0,
+        "both_wrong": 5
+    },
+    "kernel_validation": {
+        "symmetric": true,
+        "unit_diagonal": true,
+        "valid_range": true,
+        "positive_semidefinite": true,
+        "valid_shapes": true,
+        "minimum_eigenvalue": -2.0713737104042266e-15
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "model": "Classical SVM",
+    "accuracy": 0.956140350877193,
+    "precision": 0.9743589743589743,
+    "recall": 0.9047619047619048,
+    "f1_score": 0.9382716049382716,
+    "roc_auc": 0.996031746031746,
+    "training_time": 0.005299083997670095,
+    "prediction_time": 0.0005217500001890585,
+    "training_samples": 455,
+    "testing_samples": 114,
+    "features": 4,
+    "confusion_matrix": [
+        [
+            71,
+            1
+        ],
+        [
+            4,
+            38
+        ]
+    ]
+}

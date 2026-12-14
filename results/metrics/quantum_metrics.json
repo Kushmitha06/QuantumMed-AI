@@ -1,0 +1,36 @@
+{
+    "model": "Quantum SVM",
+    "accuracy": 0.8508771929824561,
+    "precision": 0.8205128205128205,
+    "recall": 0.7619047619047619,
+    "f1_score": 0.7901234567901234,
+    "roc_auc": 0.9156746031746033,
+    "training_time": 0.9183621249976568,
+    "prediction_time": 0.18931408300704788,
+    "kernel_training_time": 0.9103260830015643,
+    "svm_training_time": 0.008036041996092536,
+    "training_samples": 455,
+    "testing_samples": 114,
+    "features": 4,
+    "qubits": 4,
+    "circuit_depth": 19,
+    "total_gates": 34,
+    "gate_distribution": {
+        "p": 14,
+        "cx": 12,
+        "h": 8
+    },
+    "repetitions": 2,
+    "entanglement": "linear",
+    "simulator": "Exact statevector",
+    "confusion_matrix": [
+        [
+            65,
+            7
+        ],
+        [
+            10,
+            32
+        ]
+    ]
+}
